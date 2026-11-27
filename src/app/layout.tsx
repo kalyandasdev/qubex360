@@ -14,7 +14,7 @@ const bricolage = Bricolage_Grotesque({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Websites, Mobile Apps, ERP, SEO & Digital Marketing in Guwahati`,
+    default: `${site.name} | Websites, Apps, Branding, SEO & Digital Marketing in Guwahati`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -25,6 +25,8 @@ export const metadata: Metadata = {
     "mobile app development Guwahati",
     "Flutter app development",
     "React Native app development",
+    "logo design Guwahati",
+    "graphic design Assam",
     "SEO Guwahati",
     "digital marketing Assam",
     "Qubex360",

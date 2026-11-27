@@ -3,7 +3,7 @@ export const site = {
   name: "Qubex360",
   tagline: "One step for every digital solution",
   description:
-    "Qubex360 is a Guwahati-based studio building websites, mobile apps, ERP & custom software, and running SEO and digital marketing for businesses across Assam and India.",
+    "Qubex360 is a Guwahati-based studio building websites, mobile apps, ERP & custom software, designing logos and graphics, and running SEO and digital marketing for businesses across Assam and India.",
   // The live address. On Vercel this is the project's production domain
   // (the .vercel.app address now, qubex360.com once the domain is connected),
   // so link previews, the sitemap and canonical links always point somewhere

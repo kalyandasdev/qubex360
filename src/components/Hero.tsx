@@ -6,7 +6,7 @@ import { site, whatsappLink } from "@/lib/site";
 import { Magnetic, ease } from "./motion";
 import { HeroVisual } from "./HeroVisual";
 
-const cycle = ["Websites", "Mobile apps", "ERP software", "SEO", "Digital marketing"];
+const cycle = ["Websites", "Mobile apps", "ERP software", "Logo design", "SEO", "Digital marketing"];
 
 // Headline: two lines, one for tech and one for marketing.
 // The tagline from the Qubex360 logo. One "line" that wraps naturally; `accent` lists the highlighted words.
@@ -159,7 +159,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.7, ease }}
             className="mt-7 max-w-xl text-lg leading-relaxed text-ink-2 [@media(min-width:1024px)_and_(max-height:860px)]:mt-5 [@media(min-width:1024px)_and_(max-height:860px)]:text-base"
           >
-            We design and build websites, mobile apps and business software, then bring the customers in with SEO, ads and social
+            We design logos and brands, build websites, mobile apps and business software, then bring the customers in with SEO, ads and social
             media. One team in Guwahati, from the first line of code to your first sale.
           </motion.p>
 

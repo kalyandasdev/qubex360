@@ -214,7 +214,45 @@ function MobileArt({ open }: { open: boolean }) {
   );
 }
 
+function DesignArt({ open }: { open: boolean }) {
+  const swatches = ["#0a91fc", "#7a2cf5", "#fd7b03", "#fdc300"];
+  return (
+    <Stage open={open}>
+      {/* artboard */}
+      <L z={0} hz={0} open={open} className="left-[8%] top-[6%] h-[86%] w-[78%] rounded-2xl bg-paper shadow-2xl ring-1 ring-ink/10">
+        <div
+          className="h-full w-full rounded-2xl"
+          style={{ backgroundImage: "radial-gradient(rgba(10,26,63,0.12) 1px, transparent 1px)", backgroundSize: "12px 12px" }}
+        />
+      </L>
+      {/* logo being designed */}
+      <L z={40} hz={110} open={open} className="left-[24%] top-[18%] grid h-[46%] w-[34%] place-items-center rounded-2xl bg-ink shadow-xl">
+        <span className="relative grid h-14 w-14 place-items-center">
+          <span className="absolute inset-0 rounded-full border-[6px] border-[#7a2cf5] border-r-[#fd7b03] border-t-[#0a91fc]" />
+          <span className="absolute -bottom-1 right-0 h-6 w-3 rotate-[-35deg] rounded-full bg-[#fdc300]" />
+        </span>
+      </L>
+      {/* typography card */}
+      <L z={60} hz={150} open={open} className="right-[6%] top-[12%] rounded-xl bg-paper px-3 py-2 shadow-xl">
+        <span className="block font-display text-2xl font-extrabold leading-none text-ink">Aa</span>
+        <span className="mt-1 block text-[9px] font-semibold text-ink/50">Brand font</span>
+      </L>
+      {/* colour swatches */}
+      <L z={50} hz={130} open={open} className="left-[22%] top-[72%] flex gap-1.5 rounded-full bg-paper px-2.5 py-2 shadow-xl">
+        {swatches.map((c) => (
+          <span key={c} className="h-5 w-5 rounded-full ring-2 ring-paper" style={{ background: c }} />
+        ))}
+      </L>
+      {/* pen tool */}
+      <L z={90} hz={200} open={open} className="right-[16%] top-[52%] text-4xl drop-shadow-xl">
+        🖋️
+      </L>
+    </Stage>
+  );
+}
+
 export const serviceArt: Record<string, (p: { open: boolean }) => ReactNode> = {
+  design: DesignArt,
   websites: WebArt,
   software: ErpArt,
   mobile: MobileArt,
@@ -235,6 +273,7 @@ const looks = [
   { bg: "bg-gradient-to-br from-[#0a91fc] to-[#4c12b8] text-white", sub: "text-white/85", chip: "border-white/30 text-white", cta: "bg-ink text-paper", bar: "bg-ink", icon: "📱" },
   { bg: "bg-paper text-ink ring-1 ring-ink/10", sub: "text-ink-2", chip: "border-ink/15 text-ink-2", cta: "bg-ink text-paper", bar: "bg-flame", icon: "🔎" },
   { bg: "bg-brand text-white", sub: "text-white/85", chip: "border-white/30 text-white", cta: "bg-ink text-paper", bar: "bg-ink", icon: "📈" },
+  { bg: "bg-gradient-to-br from-[#fdc300] to-[#fd7b03] text-ink", sub: "text-ink/80", chip: "border-ink/25 text-ink", cta: "bg-ink text-paper", bar: "bg-ink", icon: "🎨" },
 ];
 
 const CYCLE_MS = 5500;
@@ -317,7 +356,7 @@ export function Services() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHead
           eyebrow="What we do"
-          title="Five ways we help your business *grow.*"
+          title="Six ways we help your business *grow.*"
           text="Pick one service or let us handle the whole thing. Either way, you deal with one team that knows your business."
         />
 
@@ -349,7 +388,7 @@ export function Services() {
                     choose(i);
                   }
                 }}
-                animate={{ flexGrow: isActive ? 7 : 1 }}
+                animate={{ flexGrow: isActive ? 9 : 1 }}
                 transition={{ type: "spring", stiffness: 140, damping: 22 }}
                 className={`relative min-w-0 basis-0 cursor-pointer overflow-hidden rounded-[2rem] shadow-xl shadow-ink/10 outline-none focus-visible:ring-4 focus-visible:ring-flame/40 ${look.bg}`}
               >
@@ -399,7 +438,7 @@ export function Services() {
         </motion.div>
 
         {/* Mobile / tablet: stacked accordion */}
-        <div className="mt-6 space-y-2 sm:mt-8 sm:space-y-3 lg:hidden">
+        <div className="mt-5 space-y-1.5 sm:mt-8 sm:space-y-3 lg:hidden">
           {services.map((s, i) => {
             const look = looks[i];
             const isActive = active === i;
@@ -415,7 +454,7 @@ export function Services() {
                   type="button"
                   aria-expanded={isActive}
                   onClick={() => choose(i)}
-                  className="flex w-full items-center gap-3 px-4 py-3 text-left sm:gap-4 sm:p-5"
+                  className="flex w-full items-center gap-3 px-4 py-2.5 text-left sm:gap-4 sm:p-5"
                 >
                   <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-paper text-lg shadow-sm sm:h-11 sm:w-11 sm:text-xl">{look.icon}</span>
                   <span className="min-w-0 flex-1">

@@ -39,6 +39,14 @@ export const services = [
       "Social media, paid ads and WhatsApp campaigns that bring in real leads, tracked end to end so you know what every rupee returns.",
     points: ["Meta & Google Ads", "Social media management", "WhatsApp marketing", "Analytics & tracking"],
   },
+  {
+    id: "design",
+    no: "06",
+    title: "Graphic & logo design",
+    blurb:
+      "Logos, brand identity and everyday graphics that make your business look as good as it is, from business cards to social posts.",
+    points: ["Logo & brand identity", "Social media graphics", "Flyers, brochures & banners", "Packaging & print"],
+  },
 ];
 
 export const work = [

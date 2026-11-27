@@ -249,6 +249,52 @@ export const servicePages: ServicePage[] = [
     ],
     cta: "Hi Qubex360, I'd like to plan a marketing campaign for my business.",
   },
+  {
+    id: "design",
+    slug: "logo-graphic-design-guwahati",
+    heading: "Logo & graphic design that gets you *noticed*",
+    metaTitle: "Logo & Graphic Design in Guwahati: Branding by Qubex360",
+    metaDescription:
+      "Logo design, brand identity, social media graphics, flyers, brochures and packaging for businesses in Guwahati and Assam. Graphic design by Qubex360.",
+    intro:
+      "People judge a business in seconds, often by its logo, its signboard or a single Instagram post. We design logos and graphics that look professional, feel like you and stay consistent everywhere your customers see you.",
+    included: [
+      { title: "Logo design", text: "A logo made for your business, shown in a few directions so you can pick the one that feels right." },
+      { title: "Brand identity kit", text: "Your colours, fonts and logo versions in one simple guide, so everything stays consistent." },
+      { title: "Social media graphics", text: "Post and story templates, festival greetings and offer creatives that match your brand." },
+      { title: "Print design", text: "Business cards, flyers, brochures, menus, banners and standees, ready for your printer." },
+      { title: "Packaging & labels", text: "Boxes, labels and stickers that stand out on the shelf and in delivery bags." },
+      { title: "All the files you need", text: "Every design in print and web formats (PDF, PNG, SVG and source files), yours to keep." },
+    ],
+    forWho: [
+      "New businesses that need a logo and a look before they launch",
+      "Established businesses whose logo feels outdated or inconsistent",
+      "Shops, restaurants and brands that post on social media every week",
+      "Anyone who needs flyers, banners or packaging for an event or product",
+    ],
+    tech: ["Adobe Illustrator", "Adobe Photoshop", "Figma", "Adobe InDesign", "Canva templates"],
+    steps: [
+      { title: "Brief", text: "We learn about your business, your customers and the feel you want." },
+      { title: "Concepts", text: "We share a few different design directions for you to react to." },
+      { title: "Refine", text: "We polish the one you like until it feels exactly right." },
+      { title: "Deliver", text: "You get every file and format you need, ready for print and web." },
+    ],
+    faqs: [
+      {
+        q: "How many logo options will I see?",
+        a: "We start with a few different directions, then refine the one you like best. We agree the number of revisions in your quote, so there are no surprises.",
+      },
+      {
+        q: "Will I own the logo and the files?",
+        a: "Yes. Once the project is paid, the logo and all source files are yours, including the versions you need for print and web.",
+      },
+      {
+        q: "Can you refresh my existing logo instead of starting over?",
+        a: "Yes. If your logo already has recognition, we can modernise it while keeping what customers know.",
+      },
+    ],
+    cta: "Hi Qubex360, I'd like help with a logo or graphic design.",
+  },
 ];
 
 export function getServicePage(slug: string) {
