@@ -189,6 +189,68 @@ function SearchCard() {
   );
 }
 
+/** Mobile app build: Android & iOS bars fill, then go live. */
+function AppCard() {
+  const stores = [
+    {
+      name: "Google Play",
+      icon: (
+        <svg viewBox="0 0 24 24" className="h-3.5 w-3.5">
+          <path d="M5 3.5v17l9-8.5z" fill="#0a91fc" />
+          <path d="M5 3.5l9 8.5 3-2.8L7.2 3.2C6.4 2.8 5.6 2.9 5 3.5z" fill="#34d399" />
+          <path d="M5 20.5l9-8.5 3 2.8-9.8 6c-.8.4-1.6.3-2.2-.3z" fill="#f43f5e" />
+          <path d="M17 9.2l2.6 1.5c1 .6 1 2 0 2.6L17 14.8 14 12z" fill="#fdc300" />
+        </svg>
+      ),
+      tint: "bg-emerald-50",
+      delay: 1.4,
+    },
+    {
+      name: "App Store",
+      icon: <span className="text-[11px] font-black leading-none text-white">A</span>,
+      tint: "bg-gradient-to-br from-sky-400 to-blue-600",
+      delay: 1.9,
+    },
+  ];
+  return (
+    <div className="w-[180px] rounded-2xl border border-ink/10 bg-paper p-3 shadow-2xl shadow-ink/25">
+      <div className="flex items-center justify-between">
+        <span className="text-[11px] font-semibold uppercase tracking-wider text-muted">📱 Mobile app</span>
+        <span className="rounded-full bg-ink px-2 py-0.5 font-mono text-[9px] font-semibold text-paper">v1.0</span>
+      </div>
+      <div className="mt-3 space-y-2.5">
+        {stores.map((st) => (
+          <div key={st.name} className="flex items-center gap-2">
+            <span className={`grid h-6 w-6 shrink-0 place-items-center rounded-md ${st.tint}`}>{st.icon}</span>
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center justify-between text-[10px] font-semibold text-ink">
+                <span>{st.name}</span>
+                <motion.span
+                  className="rounded-full bg-emerald-100 px-1.5 text-[9px] text-emerald-700"
+                  initial={{ opacity: 0, scale: 0.6 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: st.delay + 1.1, duration: 0.3 }}
+                >
+                  ✓ Live
+                </motion.span>
+              </div>
+              <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-ink/10">
+                <motion.div
+                  className="h-full rounded-full bg-gradient-to-r from-sky-400 via-flame to-orange-400"
+                  initial={{ width: "0%" }}
+                  animate={{ width: "100%" }}
+                  transition={{ delay: st.delay, duration: 1.1, ease }}
+                />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p className="mt-2.5 text-[9px] text-muted">Flutter · iOS + Android</p>
+    </div>
+  );
+}
+
 const leads = [
   { icon: "📩", text: "Qualified lead from Meta Ads" },
   { icon: "🛒", text: "Order confirmed" },
@@ -307,6 +369,9 @@ export function HeroVisual({ mx, my }: { mx: MotionValue<number>; my: MotionValu
           </Layer>
           <Layer x={0} y={330} z={110} mx={lx} my={ly} delay={0.8} float={10}>
             <ChartCard />
+          </Layer>
+          <Layer x={208} y={292} z={165} mx={lx} my={ly} delay={0.9} float={9}>
+            <AppCard />
           </Layer>
           <Layer x={350} y={170} z={150} mx={lx} my={ly} delay={0.5} float={12}>
             <Phone />
