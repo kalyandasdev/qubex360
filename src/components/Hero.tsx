@@ -9,9 +9,9 @@ import { HeroVisual } from "./HeroVisual";
 const cycle = ["Websites", "Mobile apps", "ERP software", "SEO", "Digital marketing"];
 
 // Headline: two lines, one for tech and one for marketing.
-// The tagline from the Qubex360 logo. One "line" that wraps naturally; `accent` is the highlighted word.
+// The tagline from the Qubex360 logo. One "line" that wraps naturally; `accent` lists the highlighted words.
 const lines = [
-  { words: ["A", "complete", "ecosystem", "for", "creativity,", "marketing", "and", "technology."], accent: 2 },
+  { words: ["A", "complete", "ecosystem", "for", "creativity,", "marketing", "and", "technology."], accent: [2, 7] },
 ];
 
 export function Hero() {
@@ -119,7 +119,7 @@ export function Hero() {
             {lines.map((line, li) => (
               <span key={li} className="block">
                 {line.words.map((w, k) => {
-                  const accent = k === line.accent;
+                  const accent = line.accent.includes(k);
                   return (
                     <span key={k} aria-hidden="true" className="inline-block overflow-hidden pb-[0.12em] align-bottom">
                       <motion.span
