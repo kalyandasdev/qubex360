@@ -92,7 +92,7 @@ function LiveToast() {
 function Funnel() {
   const reduce = useReducedMotion();
   return (
-    <div className="relative mx-auto w-full max-w-[12rem] overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] sm:max-w-md lg:max-w-[20rem] border border-paper/10 bg-[#0c1530] p-4 text-paper shadow-2xl shadow-flame/10 sm:p-6">
+    <div className="relative mx-auto w-full max-w-md overflow-hidden rounded-[1.5rem] sm:rounded-[2rem] lg:max-w-[20rem] border border-paper/10 bg-[#0c1530] p-4 text-paper shadow-2xl shadow-flame/10 sm:p-6">
       {/* soft glow + dot grid */}
       <div aria-hidden="true" className="pointer-events-none absolute -bottom-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-flame/35 blur-3xl" />
       <div
@@ -102,7 +102,7 @@ function Funnel() {
       />
 
       <div className="relative flex items-center justify-between">
-        <p className="font-display text-xs font-bold sm:text-lg">How marketing becomes sales</p>
+        <p className="font-display text-base font-bold sm:text-lg">How marketing becomes sales</p>
         <span className="flex items-center gap-2 rounded-full bg-paper/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-paper/80">
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
@@ -172,10 +172,10 @@ function Funnel() {
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.6, delay: 0.5 + k * 0.15, ease }}
             >
-              <text x={CX} y={t.mid - 3} textAnchor="middle" className="fill-paper font-display text-[20px] font-bold">
+              <text x={CX} y={t.mid - 3} textAnchor="middle" className="fill-paper font-display text-[22px] font-bold">
                 {f.label}
               </text>
-              <text x={CX} y={t.mid + 17} textAnchor="middle" className="fill-paper/60 text-[11px]">
+              <text x={CX} y={t.mid + 17} textAnchor="middle" className="fill-paper/60 text-[12px]">
                 {f.text}
               </text>
               <text x={CX - (t.hw0 + t.hw1) / 2 - 16} y={t.mid + 5} textAnchor="end" className="fill-paper/40 font-display text-[12px] font-bold">
