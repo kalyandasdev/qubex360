@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f7f7fc;
+  --color-paper-2: #ececf6;
+  --color-ink: #0a1a3f;
+  --color-ink-2: #2f3a5c;
+  --color-muted: #6b7394;
+  --color-flame: #7a2cf5;
+  --color-flame-dark: #5b17d6;
+  --color-sky: #0a91fc;
+  --color-sun: #fd7b03;
+  --color-gold: #fdc300;
+  --font-sans: var(--font-bricolage);
+  --font-display: var(--font-bricolage);
+}
+
+html {
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+::selection {
+  background: var(--color-flame);
+  color: white;
+}
+
+.grain {
+  background-image: radial-gradient(rgba(10, 26, 63, 0.06) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Qubex360 logo gradient: blue -> violet -> orange */
+.bg-brand {
+  background-image: linear-gradient(100deg, #0a91fc 0%, #7a2cf5 45%, #fd7b03 100%);
+}
+.text-brand {
+  background-image: linear-gradient(100deg, #0a91fc 0%, #7a2cf5 50%, #fd7b03 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.06em; /* keep the last letter from being clipped */
+}
