@@ -4,7 +4,13 @@ export const site = {
   tagline: "One step for every digital solution",
   description:
     "Qubex360 is a Guwahati-based studio building websites, mobile apps, ERP & custom software, and running SEO and digital marketing for businesses across Assam and India.",
-  url: "https://qubex360.com",
+  // The live address. On Vercel this is the project's production domain
+  // (the .vercel.app address now, qubex360.com once the domain is connected),
+  // so link previews, the sitemap and canonical links always point somewhere
+  // that actually loads. Set NEXT_PUBLIC_SITE_URL to override it.
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "https://qubex360.com"),
   city: "Guwahati, Assam",
   // WhatsApp number in international format, digits only (e.g. 919876543210)
   whatsapp: "917099703530",

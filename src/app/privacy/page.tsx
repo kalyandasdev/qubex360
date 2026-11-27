@@ -48,7 +48,7 @@ export default function PrivacyPage() {
 
         <p className="mt-8 text-lg leading-relaxed text-ink-2">
           {site.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is a studio based in {site.city}, India. This page explains what
-          information we collect when you use {site.url.replace("https://", "")}, why we collect it and what you can do about
+          information we collect when you use our website, why we collect it and what you can do about
           it. We keep it short and in plain language.
         </p>
 
