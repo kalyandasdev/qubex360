@@ -9,9 +9,9 @@ import { HeroVisual } from "./HeroVisual";
 const cycle = ["Websites", "Mobile apps", "ERP software", "SEO", "Digital marketing"];
 
 // Headline: two lines, one for tech and one for marketing.
+// The tagline from the Qubex360 logo. One "line" that wraps naturally; `accent` is the highlighted word.
 const lines = [
-  { words: ["Tech", "that", "works."], accent: -1 },
-  { words: ["Marketing", "that", "sells."], accent: 2 },
+  { words: ["A", "complete", "ecosystem", "for", "creativity,", "marketing", "and", "technology."], accent: 2 },
 ];
 
 export function Hero() {
@@ -110,11 +110,11 @@ export function Hero() {
           </motion.p>
 
           <motion.h1
-            className="font-display text-[2.4rem] font-extrabold leading-[0.98] tracking-tight sm:text-6xl lg:text-[clamp(2.8rem,min(4.6vw,8vh),4.8rem)]"
+            className="font-display text-[2.15rem] font-extrabold leading-[1.02] tracking-tight sm:text-[3.4rem] lg:text-[clamp(2.5rem,min(3.9vw,6.6vh),3.6rem)]"
             initial="hidden"
             animate="show"
             transition={{ staggerChildren: 0.08, delayChildren: 0.15 }}
-            aria-label="Tech that works. Marketing that sells."
+            aria-label="A complete ecosystem for creativity, marketing and technology."
           >
             {lines.map((line, li) => (
               <span key={li} className="block">
